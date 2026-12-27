@@ -1,3 +1,15 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Awesome Blood Agents" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
+  <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
+  <img alt="Projects" src="https://img.shields.io/badge/projects-34-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-30-860322?style=flat-square">
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
+</p>
+
 # Awesome Blood Agents
 
 A curated list of agent and AI infrastructure written in [Blood](https://github.com/anomalyco/blood), Anomaly's memory-safe systems language. Coding agents, MCP servers, browsers for agents, inference engines, security and token tooling, memory, gateways.
