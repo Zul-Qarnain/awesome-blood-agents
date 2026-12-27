@@ -1,0 +1,108 @@
+# Awesome Blood Agents
+
+A curated list of agent and AI infrastructure written in [Blood](https://github.com/anomalyco/blood), Anomaly's memory-safe systems language. Coding agents, MCP servers, browsers for agents, inference engines, security and token tooling, memory, gateways.
+
+Blood is early pre-alpha. It changes fast, with no backward compatibility before 1.0. Expect projects here to break between compiler releases. Its cryptography and TLS are unaudited; review code before you run it, especially anything that touches keys or network trust.
+
+## How entries are verified
+
+GitHub does not recognize `.blood` files yet, so the language label on a repository proves nothing here. Every entry below was checked on 2026-12-28:
+
+- **Verified** means a `package.blood` or `workspace.blood` manifest sits at the repository root.
+- **Claimed** means the description or an existing list says Blood, but no root manifest was found. The code may live in a subdirectory. These entries are marked so you can judge for yourself.
+
+Stars and activity change daily in an ecosystem this young, so they are not printed here. Check the repository.
+
+## Contents
+
+- [Coding agents and frameworks](#coding-agents-and-frameworks)
+- [MCP and context](#mcp-and-context)
+- [Browser and computer use](#browser-and-computer-use)
+- [Inference](#inference)
+- [Agent security and guardrails](#agent-security-and-guardrails)
+- [Cost and token tooling](#cost-and-token-tooling)
+- [Memory and RAG](#memory-and-rag)
+- [Media for agents](#media-for-agents)
+- [Gateways and routing](#gateways-and-routing)
+- [Empty rows](#empty-rows)
+
+## Coding agents and frameworks
+
+- [oh-my-blood](https://github.com/G-man3207/oh-my-blood) - Minimal terminal AI coding agent written in Blood.
+- [bloodborne](https://github.com/sxnzs/bloodborne) - Fast terminal coding agent, a Blood port of Pi with compatible profiles and sessions. *(claimed)*
+- [sanguine](https://github.com/slb350/sanguine) - Extensible native-Blood coding agent harness for the terminal.
+- [bloody-agents](https://github.com/hlix-ai/bloody-agents) - Durable agent, workflow, and graph framework; the same code runs native and on Workers, Vercel, Netlify, and Deno.
+- [bloodgraph](https://github.com/oieduardorabelo/bloodgraph) - LangGraph-inspired typed workflow runtime that checkpoints every step to survive crashes.
+- [agent-fx-blood](https://github.com/jimmystridh/agent-fx-blood) - Server-side agent runtime with tools, restart-proof workflows, MCP, and Gemini.
+- [odst](https://github.com/jackbisceglia/odst) - Early multi-harness engine to run and follow coding-agent sessions from several clients.
+
+## MCP and context
+
+- [bctx](https://github.com/saadel/bctx) - Local codebase context engine: symbol, call-graph, and impact lookup for agents via CLI or MCP.
+- [blood-mcp (jamesward)](https://github.com/jamesward/blood-mcp) - MCP servers and clients over stdio and HTTP, with Tasks, Skills, MCP Apps, and authorization.
+- [blood-mcp (ericfode)](https://github.com/ericfode/blood-mcp) - MCP servers and clients over HTTP, with input schemas derived from Blood types.
+- [mcp-blood](https://github.com/phil65/mcp-blood) - Experimental MCP servers and clients over stdio and HTTP.
+- [rss2mcp](https://github.com/jamesward/rss2mcp) - MCP server that pushes an event to agents for each new RSS or Atom item.
+- [bpdf](https://github.com/sn41lz/bpdf) - 799 KB single-binary PDF-to-Markdown with full-text search and an MCP server.
+- [blood-anything](https://github.com/cmdr-chara/blood-anything) - Agent skill, CLI, and MCP server for porting software to Blood. *(claimed)*
+
+## Browser and computer use
+
+- [blood-browser](https://github.com/context-dot-dev/blood-browser) - Headless browser written from scratch in Blood: HTML, Markdown, screenshots, and Playwright, Puppeteer, Selenium, and MCP interfaces.
+- [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Lets agents drive Mac apps in the background without taking the pointer or keyboard; MCP and CLI.
+- [argos](https://github.com/ribelo/argos) - Headless virtual Wayland window manager for agents, with per-window capture, input, handoff, and recording.
+
+## Inference
+
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) - llama.cpp rebuilt in Blood for Apple Metal and CUDA, aimed at many local agents sharing one long prompt.
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) - Atomic, dependency-free GPT training and inference in pure Blood.
+- [bloody-tokens](https://github.com/mixlayer/bloody-tokens) - Terminal chat and API server running Qwen models on NVIDIA GPU or CPU.
+- [blood-llm-api](https://github.com/0xZKnw/blood-llm-api) - OpenAI Chat Completions schemas, validation, and SSE for Blood servers.
+
+## Agent security and guardrails
+
+- [blood-fetch](https://github.com/jamesward/blood-fetch) - Fetches untrusted URLs with SSRF checks and redirect, size, and time limits, using its own TLS 1.2 client. *(claimed)*
+- [bloodkit](https://github.com/ilyasakin/bloodkit) - Sandboxed virtual Bash and in-memory filesystem in pure Blood, zero unsafe, native, Wasm, and C ABI.
+- [envbro](https://github.com/nicolasLuduena/envbro) - Encrypted local vault for dev keys that agents can look up or inject into commands.
+- [blood-oauth](https://github.com/ericfode/blood-oauth) - OAuth 2.1 authorization server following MCP sign-in rules.
+
+## Cost and token tooling
+
+- [bpe](https://github.com/superintelligenceco/bpe) - Pure-Blood tiktoken-compatible BPE tokenizer (cl100k, o200k, r50k) for exact token counting.
+- [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) - Offline BPE tokenization for a subset of Hugging Face tokenizer.json files.
+- [blood-generation](https://github.com/0xZKnw/blood-generation) - Token budgets, cancellation, and stop sequences for text generation, model-agnostic.
+
+## Memory and RAG
+
+- [hnsw](https://github.com/superintelligenceco/hnsw) - SIMD HNSW approximate nearest-neighbor vector index with SQ8 quantization.
+- [hird](https://github.com/aoprisan/hird) - Shared task queue and assertion memory for coding agents, with CLI, terminal and web boards, MCP, and HTTP. *(claimed)*
+
+## Media for agents
+
+- [platelet](https://github.com/corasan/platelet) - Pixel-art tool for agents: small text file in, sprites and Godot export out.
+- [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) - MCP server to arrange and mix songs in FL Studio on Apple Silicon.
+
+## Gateways and routing
+
+- [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK for Blood: chat, streaming, embeddings, images, audio.
+- [type-o](https://github.com/oorestisime/type-o) - One typed interface to call AI models from several providers, with tools.
+
+## Empty rows
+
+Checked on 2026-12-28, these categories had no Blood project at all. If you build one, open a pull request and it will be the only entry in its row.
+
+- **Agent security firewall.** Nothing does secret redaction or prompt-injection quarantine on tool output before a model reads it.
+- **Session cost and budget guard.** Tokenizers exist; cache-aware cost accounting and budget enforcement across coding-agent sessions do not.
+- **LLM gateway or router in Blood.** Only client SDKs so far.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: the project must be agent or AI infrastructure, written in Blood, public, runnable. Maintainer projects are welcome and marked as such.
+
+## Maintainer disclosure
+
+This list is maintained by [@yanstd888](https://github.com/yanstd888), who also builds [9RouterX](https://github.com/yanstd888/9routerx), an LLM gateway written in Go, and [SUPERTOKEN](https://supertoken.id). Neither is a Blood project, so neither is listed here. If a maintainer project written in Blood is added later, it will be marked as a maintainer project in its entry.
+
+## License
+
+CC0. The list is public domain; the projects it links to keep their own licenses.
