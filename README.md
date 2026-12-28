@@ -16,8 +16,23 @@ A curated list of agent and AI infrastructure written in [Blood](https://github.
 
 Blood is early pre-alpha. It changes fast, with no backward compatibility before 1.0. Expect projects here to break between compiler releases. Its cryptography and TLS are unaudited; review code before you run it, especially anything that touches keys or network trust.
 
-![Awesome Blood Agents site](assets/site.png)
+## Quick start
 
+Browse the searchable site, or clone the list and open it locally:
+
+```sh
+git clone https://github.com/yanstd888/awesome-blood-agents.git
+cd awesome-blood-agents
+open docs/index.html   # macOS; use xdg-open on Linux, start on Windows
+```
+
+To try a project from the list, install Blood first, then follow that project's README:
+
+```sh
+curl -fsSL https://blood-lang.org/install.sh | sh
+export PATH="$HOME/.blood/bin:$PATH"
+blood --version
+```
 
 ## How entries are verified
 
