@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-36-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-32-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-65-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-60-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -21,7 +21,7 @@ Daftar terkurasi infrastruktur agen dan AI yang ditulis dengan [Blood](https://g
 Blood masih early pre-alpha. Bahasanya berubah cepat, tanpa kompatibilitas mundur sebelum 1.0. Proyek di sini bisa rusak di antara rilis compiler. Kriptografi dan TLS-nya belum diaudit; periksa kodenya sebelum menjalankan, terutama yang menyentuh kunci atau kepercayaan jaringan.
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Situs Awesome Blood Agents: kartu yang bisa dicari untuk 36 proyek agen Blood" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Situs Awesome Blood Agents: kartu yang bisa dicari untuk 65 proyek agen Blood" width="100%"></a>
 </p>
 
 ## Mulai cepat
@@ -74,6 +74,15 @@ Star dan aktivitas berubah setiap hari di ekosistem semuda ini, jadi tidak dicet
 - [agent-fx-blood](https://github.com/jimmystridh/agent-fx-blood) - Runtime agen sisi server dengan tools, workflow tahan restart, MCP, dan Gemini.
 - [odst](https://github.com/jackbisceglia/odst) - Mesin multi-harness awal untuk menjalankan dan mengikuti sesi agen coding dari beberapa client.
 
+
+- [intentic](https://github.com/intentic/intentic) - Workspace open-source untuk agen coding bersama di mesin sendiri, memakai paket Claude, Codex, Gemini, atau Grok; paket Blood dalam repo campuran.
+- [pi-blood](https://github.com/arhen/pi-blood) - Agen coding terminal pi yang di-porting ke Blood, alpha.
+- [typ0](https://github.com/galfrevn/typ0) - Agen coding terminal ringan untuk menjelajahi kode, mencoba perbaikan secara paralel, dan meninjau perubahan sebelum commit.
+- [dracula](https://github.com/danieljvdm/dracula) - Mesin agen yang bisa dilanjutkan dengan tools typed, gerbang persetujuan manusia, dan pemulihan berbasis SQLite.
+- [hermes-blood](https://github.com/sylvanismm/hermes-blood) - Agen AI baris perintah untuk terminal Windows, dengan provider, tools, dukungan browser, plugin, dan persistensi.
+- [vein (GatienBoquet)](https://github.com/GatienBoquet/vein) - Agen coding terminal kecil dan cepat dalam satu program 8 MB, dengan dukungan MCP dan skill.
+- [thermite](https://github.com/anomalyco/thermite) - Infrastructure as code untuk agen: definisi plan-before-apply dan deploy yang bisa dilanjutkan, dengan library Blood di subdirektori. *(diklaim)*
+
 ## MCP dan konteks
 
 - [bctx](https://github.com/saadel/bctx) - Mesin konteks codebase lokal: pencarian simbol, call-graph, dan dampak untuk agen lewat CLI atau MCP.
@@ -84,11 +93,29 @@ Star dan aktivitas berubah setiap hari di ekosistem semuda ini, jadi tidak dicet
 - [bpdf](https://github.com/sn41lz/bpdf) - PDF-ke-Markdown satu binary 799 KB dengan pencarian full-text dan server MCP.
 - [blood-anything](https://github.com/cmdr-chara/blood-anything) - Skill agen, CLI, dan server MCP untuk mem-porting software ke Blood. *(diklaim)*
 
+
+- [dora](https://github.com/butttons/dora) - CLI graph dan query codebase cepat tanpa konfigurasi untuk agen, sekitar 2 MB, sepuluh bahasa.
+- [blood-phone](https://github.com/lusor-ai/blood-phone) - CLI ponsel dan server MCP stdio dalam satu binary 1,5 MB.
+- [blood-mcp (AndreaGriffiths11)](https://github.com/AndreaGriffiths11/blood-mcp) - Server MCP stdio yang memberi agen diagnostik compiler Blood, signature, panduan, dan tinjauan AGENTS.md.
+- [bloodmcp](https://github.com/ahmed-dev25/bloodmcp) - Enam server referensi MCP dalam satu binary native, dengan pinning dan supervisi tool.
+- [coagula](https://github.com/Siyfion/coagula) - Workbench API dalam satu binary: CLI, GUI, TUI, pengujian load dan diff, serta server MCP 13 tool.
+- [necronomicon](https://github.com/sxnzs/necronomicon) - Pelacak ekosistem Blood langsung yang memeringkat proyek berdasarkan traksi GitHub, disajikan ke agen lewat MCP.
+- [handoff](https://github.com/Mrgon134/handoff) - Brief handoff sesi antar-agen yang deterministik dari transkrip Claude Code, Codex, dan OpenCode ditambah status git.
+
 ## Browser dan penggunaan komputer
 
 - [blood-browser](https://github.com/context-dot-dev/blood-browser) - Browser headless yang ditulis dari nol dengan Blood: HTML, Markdown, screenshot, dan antarmuka Playwright, Puppeteer, Selenium, serta MCP.
 - [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) - Membuat agen bisa mengendalikan aplikasi Mac di latar belakang tanpa mengambil alih pointer atau keyboard; MCP dan CLI.
 - [argos](https://github.com/ribelo/argos) - Window manager Wayland virtual headless untuk agen, dengan capture per-window, input, handoff, dan perekaman.
+
+
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Browser dari nol dengan Blood yang dibagikan dengan agenmu, tanpa Chromium, WebKit, atau Gecko.
+- [skybleed](https://github.com/ribelo/skybleed) - Runner refleks desktop CLI dan MCP di atas argos dan niri dengan model keputusan Liquid AI.
+- [bloodwright](https://github.com/Thimorrow/bloodwright) - Otomasi browser eksperimental untuk agen dengan driver native Chromium, Firefox, dan WebKit, kompatibilitas Playwright parsial.
+- [leech](https://github.com/consolelabs/leech) - Agen AI kecil yang berjalan sebagai WebAssembly di tab browser, melanjutkan setelah refresh.
+- [blood-sandbox](https://github.com/olostep-api/blood-sandbox) - VM Linux lokal sekali pakai tempat agen menulis kode, menjalankan tes, dan me-render halaman, tanpa Docker atau akun cloud.
+- [cyclops](https://github.com/jimnguyendev/cyclops) - Browser headless untuk agen dari nol dengan Blood, V8 untuk skrip, antarmuka MCP dan CDP.
+- [vein (agilajah)](https://github.com/agilajah/vein) - Browser agentik hibrida: tampilan halaman diff-first, firewall keamanan prompt-injection, Chrome CDP hangat, MCP stdio.
 
 ## Inferensi
 
@@ -97,13 +124,22 @@ Star dan aktivitas berubah setiap hari di ekosistem semuda ini, jadi tidak dicet
 - [bloody-tokens](https://github.com/mixlayer/bloody-tokens) - Chat terminal dan server API yang menjalankan model Qwen di GPU NVIDIA atau CPU.
 - [blood-llm-api](https://github.com/0xZKnw/blood-llm-api) - Skema OpenAI Chat Completions, validasi, dan SSE untuk server Blood.
 
+
+- [marrow](https://github.com/codepawl/marrow) - Runtime training dan inferensi ML yang dirancang untuk pemakaian agen, binary native, tanpa CPython.
+- [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) - Mesin inferensi Blood dan Apple Metal native untuk Muse Glimmer 1.5 30B di Apple Silicon.
+- [BloodLFM](https://github.com/shanmukh05/BloodLFM) - Mesin inferensi dari nol untuk LiquidAI LFM3-1.7B GGUF dengan API kompatibel OpenAI dan UI web.
+- [macml-blood](https://github.com/pottekkat/macml-blood) - Library untuk Vision, Speech, Natural Language, Translation, dan Foundation Models on-device Apple di macOS.
+
 ## Keamanan agen dan guardrail
 
 - [blood-fetch](https://github.com/jamesward/blood-fetch) - Mengambil URL tak tepercaya dengan pemeriksaan SSRF dan batas redirect, ukuran, serta waktu, memakai client TLS 1.2 buatannya sendiri. *(diklaim)*
 - [bloodkit](https://github.com/ilyasakin/bloodkit) - Bash virtual tersandbox dan filesystem in-memory dengan Blood murni, nol unsafe, native, Wasm, dan C ABI.
 - [envbro](https://github.com/nicolasLuduena/envbro) - Vault lokal terenkripsi untuk kunci dev yang bisa dicari agen atau disuntikkan ke perintah.
 - [blood-oauth](https://github.com/ericfode/blood-oauth) - Server otorisasi OAuth 2.1 yang mengikuti aturan sign-in MCP.
-- [bloodwall](https://github.com/yanstd888/bloodwall) - Hook firewall lokal untuk agen coding: meredaksi secret dari output tool, memblokir pembacaan kredensial, menghentikan loop tak terkendali dan pengeluaran token, memindai konfigurasi MCP dan skill dengan hash-pin, serta melaporkan pemakaian token per kelas. Untuk sekarang hanya Linux x86_64. *(proyek maintainer)*
+- [bloodwall](https://github.com/yanstd888/bloodwall) - Hook firewall lokal untuk agen coding: meredaksi secret dari output tool, memblokir pembacaan kredensial, menghentikan loop tak terkendali dan pengeluaran token, memindai konfigurasi MCP dan skill dengan hash-pin, serta melaporkan pemakaian token per kelas. *(proyek maintainer)*
+
+
+- [hemobyte](https://github.com/Mvrxel/hemobyte) - Mesin JavaScript untuk skrip agen dengan batas eksekusi, checkpoint persetujuan penulisan, dan resume tanpa mengulang penulisan.
 
 ## Tooling biaya dan token
 
@@ -116,10 +152,17 @@ Star dan aktivitas berubah setiap hari di ekosistem semuda ini, jadi tidak dicet
 - [hnsw](https://github.com/superintelligenceco/hnsw) - Indeks vektor approximate nearest-neighbor HNSW SIMD dengan kuantisasi SQ8.
 - [hird](https://github.com/aoprisan/hird) - Antrean tugas bersama dan memori assertion untuk agen coding, dengan CLI, board terminal dan web, MCP, dan HTTP. *(diklaim)*
 
+
+- [BloodDB](https://github.com/0xkernveil/BloodDB) - Git untuk data lokal dan memori agen: database berversi satu file, branch, merge tiga arah, pencarian vektor SIMD.
+- [blood-marrow](https://github.com/austeane/blood-marrow) - Pencarian lokal cepat atas sesi Claude Code, Codex, dan agen lain sebelumnya, dibuat untuk di-query agen.
+
 ## Media untuk agen
 
 - [platelet](https://github.com/corasan/platelet) - Tool pixel-art untuk agen: file teks kecil masuk, sprite dan ekspor Godot keluar.
 - [blood-fl-mcp](https://github.com/ayayaQ/blood-fl-mcp) - Server MCP untuk menyusun dan mencampur lagu di FL Studio pada Apple Silicon.
+
+
+- [baku](https://github.com/anomalyco/baku) - Blender headless agent-first dari Anomaly: daemon hangat, CLI dan MCP, scripting terbatas alih-alih Python, rollback dan snapshot.
 
 ## Gateway dan routing
 
@@ -130,6 +173,14 @@ Star dan aktivitas berubah setiap hari di ekosistem semuda ini, jadi tidak dicet
 ## Baris kosong
 
 Diperiksa pada 2026-12-28, tiga kategori tidak punya proyek Blood sama sekali. Dua di antaranya terisi pada hari yang sama oleh bloodwall, proyek maintainer yang terdaftar di Keamanan agen dan guardrail di atas: itu firewall keamanan agen pertama dengan Blood (redaksi secret pada output tool sebelum model membacanya; karantina prompt-injection belum dibangun) dan penjaga biaya serta anggaran sesi pertama (batas token terukur dan pelaporan per kelas). Setiap baris kosong sekarang sudah terisi.
+
+## Terdaftar di sini?
+
+Jika proyekmu ada di daftar ini, kamu bisa menambahkan badge ini ke README-mu:
+
+```md
+[![Listed on Awesome Blood Agents](https://img.shields.io/badge/listed%20on-awesome--blood--agents-ff1739?style=flat-square)](https://github.com/yanstd888/awesome-blood-agents)
+```
 
 ## Berkontribusi
 
