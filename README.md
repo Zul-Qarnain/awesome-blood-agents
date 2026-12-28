@@ -117,4 +117,4 @@ This list is maintained by [@yanstd888](https://github.com/yanstd888), who also 
 
 ## License
 
-CC0. The list is public domain; the projects it links to keep their own licenses.
+[CC0](LICENSE). The list is public domain; the projects it links to keep their own licenses.
