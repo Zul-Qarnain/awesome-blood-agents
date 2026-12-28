@@ -16,6 +16,9 @@ A curated list of agent and AI infrastructure written in [Blood](https://github.
 
 Blood is early pre-alpha. It changes fast, with no backward compatibility before 1.0. Expect projects here to break between compiler releases. Its cryptography and TLS are unaudited; review code before you run it, especially anything that touches keys or network trust.
 
+![Awesome Blood Agents site](assets/site.png)
+
+
 ## How entries are verified
 
 GitHub does not recognize `.blood` files yet, so the language label on a repository proves nothing here. Every entry below was checked on 2026-12-28:
