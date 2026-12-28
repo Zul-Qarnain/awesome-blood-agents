@@ -1,6 +1,6 @@
 # Awesome Blood Agents
 
-> Curated, verified list of 34 agent and AI infrastructure projects written in Blood, Anomaly's memory-safe systems language. 30 entries verified by a package.blood or workspace.blood manifest in the repository root; the rest are marked claimed. Checked 2026-12-28.
+> Curated, verified list of 35 agent and AI infrastructure projects written in Blood, Anomaly's memory-safe systems language. 31 entries verified by a package.blood or workspace.blood manifest in the repository root; the rest are marked claimed. Checked 2026-12-28.
 
 Site: https://yanstd.dev/awesome-blood-agents/
 Repository: https://github.com/yanstd888/awesome-blood-agents
@@ -11,16 +11,15 @@ Blood language: https://github.com/anomalyco/blood
 - MCP and context: 7 projects
 - Browser and computer use: 3 projects
 - Inference: 4 projects
-- Agent security and guardrails: 4 projects
+- Agent security and guardrails: 5 projects
 - Cost and token tooling: 3 projects
 - Memory and RAG: 2 projects
 - Media for agents: 2 projects
 - Gateways and routing: 2 projects
 
-## Empty rows (no Blood project exists yet, checked 2026-12-28)
-- Agent security firewall (secret redaction, prompt-injection quarantine)
-- Session cost and budget guard (cache-aware cost accounting)
-- LLM gateway or router written in Blood
+## Empty rows (checked 2026-12-28)
+- LLM gateway or router in Blood (only client SDKs so far)
+- Filled 2026-12-28 by bloodwall (maintainer project): agent security firewall (secret redaction on tool output; prompt-injection quarantine not built yet) and session cost and budget guard.
 
 ## Projects
 - [oh-my-blood](https://github.com/G-man3207/oh-my-blood): Minimal terminal AI coding agent written in Blood.
@@ -48,6 +47,7 @@ Blood language: https://github.com/anomalyco/blood
 - [bloodkit](https://github.com/ilyasakin/bloodkit): Sandboxed virtual Bash and in-memory filesystem in pure Blood, zero unsafe, native, Wasm, and C ABI.
 - [envbro](https://github.com/nicolasLuduena/envbro): Encrypted local vault for dev keys that agents can look up or inject into commands.
 - [blood-oauth](https://github.com/ericfode/blood-oauth): OAuth 2.1 authorization server following MCP sign-in rules.
+- [bloodwall](https://github.com/yanstd888/bloodwall): Local firewall hook for coding agents: redacts secrets from tool output, blocks credential reads, stops runaway loops and token spend, scans MCP configs and skills with hash-pins, and reports token use by class. Linux x86_64 only for now. (maintainer project)
 - [bpe](https://github.com/superintelligenceco/bpe): Pure-Blood tiktoken-compatible BPE tokenizer (cl100k, o200k, r50k) for exact token counting.
 - [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers): Offline BPE tokenization for a subset of Hugging Face tokenizer.json files.
 - [blood-generation](https://github.com/0xZKnw/blood-generation): Token budgets, cancellation, and stop sequences for text generation, model-agnostic.
