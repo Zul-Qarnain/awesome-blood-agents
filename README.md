@@ -121,12 +121,11 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK for Blood: chat, streaming, embeddings, images, audio.
 - [type-o](https://github.com/oorestisime/type-o) - One typed interface to call AI models from several providers, with tools.
+- [bloodrouter](https://github.com/Wiliyantoro/bloodrouter) - LLM gateway/router server in Blood: OpenAI-compatible chat completions with SSE streaming passthrough, multi-upstream config routing, and per-key budget/usage accounting. *(claimed)*
 
 ## Empty rows
 
-Checked on 2026-12-28, three categories had no Blood project at all. Two of them were filled the same day by bloodwall, the maintainer project listed under Agent security and guardrails above: it is the first agent security firewall in Blood (secret redaction on tool output before a model reads it; prompt-injection quarantine is not built yet) and the first session cost and budget guard (measured-token caps and per-class reporting). One row is still empty. If you build it, open a pull request and it will be the only entry in its row.
-
-- **LLM gateway or router in Blood.** Only client SDKs so far.
+Checked on 2026-12-28, three categories had no Blood project at all. Two of them were filled the same day by bloodwall, the maintainer project listed under Agent security and guardrails above: it is the first agent security firewall in Blood (secret redaction on tool output before a model reads it; prompt-injection quarantine is not built yet) and the first session cost and budget guard (measured-token caps and per-class reporting). Every empty row is now filled.
 
 ## Contributing
 
