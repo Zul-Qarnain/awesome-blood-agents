@@ -121,7 +121,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK for Blood: chat, streaming, embeddings, images, audio.
 - [type-o](https://github.com/oorestisime/type-o) - One typed interface to call AI models from several providers, with tools.
-- [bloodrouter](https://github.com/Wiliyantoro/bloodrouter) - LLM gateway/router in Blood: fallback across OpenAI-compatible chat completions upstreams, trying the next upstream on failure and printing the first 2xx reply's `choices[0].message.content`. *(claimed)*
+- [bloodrouter](https://github.com/Wiliyantoro/bloodrouter) - LLM gateway/router server in Blood: OpenAI-compatible chat completions with SSE streaming passthrough, multi-upstream config routing, and per-key budget/usage accounting. *(claimed)*
 
 ## Empty rows
 
