@@ -129,6 +129,14 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 
 Checked on 2026-12-28, three categories had no Blood project at all. Two of them were filled the same day by bloodwall, the maintainer project listed under Agent security and guardrails above: it is the first agent security firewall in Blood (secret redaction on tool output before a model reads it; prompt-injection quarantine is not built yet) and the first session cost and budget guard (measured-token caps and per-class reporting). Every empty row is now filled.
 
+## Listed here?
+
+If your project is on this list, you can add this badge to your README:
+
+```md
+[![Listed on Awesome Blood Agents](https://img.shields.io/badge/listed%20on-awesome--blood--agents-ff1739?style=flat-square)](https://github.com/yanstd888/awesome-blood-agents)
+```
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Short version: the project must be agent or AI infrastructure, written in Blood, public, runnable. Maintainer projects are welcome and marked as such.
