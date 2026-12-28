@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://yanstd888.github.io/awesome-blood-agents/"><img alt="Website" src="https://img.shields.io/badge/website-awesome--blood--agents-ff1739?style=flat-square"></a>
   <a href="https://github.com/anomalyco/blood"><img alt="Blood" src="https://img.shields.io/badge/language-Blood-ed2344?style=flat-square"></a>
-  <img alt="Projects" src="https://img.shields.io/badge/projects-35-860322?style=flat-square">
-  <img alt="Verified" src="https://img.shields.io/badge/verified-31-860322?style=flat-square">
+  <img alt="Projects" src="https://img.shields.io/badge/projects-36-860322?style=flat-square">
+  <img alt="Verified" src="https://img.shields.io/badge/verified-32-860322?style=flat-square">
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
@@ -17,7 +17,7 @@ A curated list of agent and AI infrastructure written in [Blood](https://github.
 Blood is early pre-alpha. It changes fast, with no backward compatibility before 1.0. Expect projects here to break between compiler releases. Its cryptography and TLS are unaudited; review code before you run it, especially anything that touches keys or network trust.
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 35 Blood agent projects" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 36 Blood agent projects" width="100%"></a>
 </p>
 
 ## Quick start
@@ -121,7 +121,7 @@ Stars and activity change daily in an ecosystem this young, so they are not prin
 
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK for Blood: chat, streaming, embeddings, images, audio.
 - [type-o](https://github.com/oorestisime/type-o) - One typed interface to call AI models from several providers, with tools.
-- [bloodrouter](https://github.com/Wiliyantoro/bloodrouter) - LLM gateway/router server in Blood: OpenAI-compatible chat completions with SSE streaming passthrough, multi-upstream config routing, and per-key budget/usage accounting. *(claimed)*
+- [bloodrouter](https://github.com/Wiliyantoro/bloodrouter) - LLM gateway/router server in Blood: OpenAI-compatible chat completions with SSE streaming passthrough, multi-upstream config routing, and per-key budget/usage accounting.
 
 ## Empty rows
 
