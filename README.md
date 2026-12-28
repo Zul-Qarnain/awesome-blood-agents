@@ -10,6 +10,8 @@
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-ff7c83?style=flat-square"></a>
 </p>
 
+<p align="center"><b>English</b> | <a href="README.hi.md">हिन्दी</a> | <a href="README.zh-CN.md">简体中文</a> | <a href="README.pt-BR.md">Português</a> | <a href="README.ja.md">日本語</a> | <a href="README.id.md">Bahasa Indonesia</a></p>
+
 # Awesome Blood Agents
 
 A curated list of agent and AI infrastructure written in [Blood](https://github.com/anomalyco/blood), Anomaly's memory-safe systems language. Coding agents, MCP servers, browsers for agents, inference engines, security and token tooling, memory, gateways.
