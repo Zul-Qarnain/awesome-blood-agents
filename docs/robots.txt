@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yanstd.dev/awesome-blood-agents/sitemap.xml
