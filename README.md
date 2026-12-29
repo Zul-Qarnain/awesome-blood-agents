@@ -19,7 +19,7 @@ A curated list of agent and AI infrastructure written in [Blood](https://github.
 Blood is early pre-alpha. It changes fast, with no backward compatibility before 1.0. Expect projects here to break between compiler releases. Its cryptography and TLS are unaudited; review code before you run it, especially anything that touches keys or network trust.
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 66 Blood agent projects" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 65 Blood agent projects" width="100%"></a>
 </p>
 
 ## Quick start

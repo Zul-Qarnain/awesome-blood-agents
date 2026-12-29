@@ -21,7 +21,7 @@ Uma lista curada de infraestrutura para agentes e IA escrita em [Blood](https://
 Blood está em pré-alfa inicial. Muda rápido, sem compatibilidade retroativa antes da versão 1.0. Espere que os projetos aqui quebrem entre lançamentos do compilador. Sua criptografia e seu TLS não foram auditados; revise o código antes de executá-lo, especialmente qualquer coisa que toque chaves ou confiança de rede.
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Site Awesome Blood Agents: cartões pesquisáveis de 66 projetos de agentes em Blood" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Site Awesome Blood Agents: cartões pesquisáveis de 65 projetos de agentes em Blood" width="100%"></a>
 </p>
 
 ## Início rápido

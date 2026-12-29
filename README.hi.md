@@ -21,7 +21,7 @@
 Blood अभी early pre-alpha है। यह तेज़ी से बदलती है, और 1.0 से पहले backward compatibility नहीं है। यहाँ के प्रोजेक्ट compiler रिलीज़ के बीच टूट सकते हैं, यह मानकर चलें। इसकी cryptography और TLS का ऑडिट नहीं हुआ है; कोड चलाने से पहले उसे जाँच लें, ख़ासकर वह कोड जो keys या network trust को छूता है।
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 66 Blood agent projects" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 65 Blood agent projects" width="100%"></a>
 </p>
 
 ## त्वरित शुरुआत

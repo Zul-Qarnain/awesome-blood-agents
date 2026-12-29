@@ -21,7 +21,7 @@ Anomaly のメモリセーフなシステム言語 [Blood](https://github.com/an
 Blood は初期のプレアルファです。変化が速く、1.0 までは後方互換性がありません。ここに載っているプロジェクトがコンパイラのリリースごとに壊れることも想定してください。暗号と TLS は未監査です。実行前にコードを確認してください。特に鍵やネットワークの信頼に関わるものは注意が必要です。
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 66 Blood agent projects" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 65 Blood agent projects" width="100%"></a>
 </p>
 
 ## クイックスタート

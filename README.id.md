@@ -21,7 +21,7 @@ Daftar terkurasi infrastruktur agen dan AI yang ditulis dengan [Blood](https://g
 Blood masih early pre-alpha. Bahasanya berubah cepat, tanpa kompatibilitas mundur sebelum 1.0. Proyek di sini bisa rusak di antara rilis compiler. Kriptografi dan TLS-nya belum diaudit; periksa kodenya sebelum menjalankan, terutama yang menyentuh kunci atau kepercayaan jaringan.
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Situs Awesome Blood Agents: kartu yang bisa dicari untuk 66 proyek agen Blood" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Situs Awesome Blood Agents: kartu yang bisa dicari untuk 65 proyek agen Blood" width="100%"></a>
 </p>
 
 ## Mulai cepat
