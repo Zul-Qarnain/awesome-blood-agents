@@ -21,7 +21,7 @@
 Blood 仍处于早期 pre-alpha 阶段，变化很快，1.0 之前不保证向后兼容。这里的项目可能会随编译器版本更新而失效。它的密码学和 TLS 实现尚未经过审计；运行前请审查代码，尤其是涉及密钥或网络信任的部分。
 
 <p align="center">
-  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for 65 Blood agent projects" width="100%"></a>
+  <a href="https://yanstd.dev/awesome-blood-agents/"><img src="assets/site.png" alt="Awesome Blood Agents website: searchable cards for Blood agent projects" width="100%"></a>
 </p>
 
 ## 快速开始
